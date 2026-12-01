@@ -1,4 +1,4 @@
-# To-Do List App
+# Luma Task App
 
 A task manager built with Next.js 15 (App Router) and MongoDB, styled after the
 Figma community design **"To-Do list App (Community)"** (file key
